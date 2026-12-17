@@ -2,7 +2,7 @@
 type: Standard
 title: "Relay Pagination for List Endpoints"
 description: "Implement typed Relay cursor pagination with keyset SQL and conformance tests"
-timestamp: 2026-07-24T22:48:14Z
+timestamp: 2026-12-16T20:00:00Z
 generated:
   by: human:nadeem
   at: 2026-07-24T22:48:14Z
@@ -49,9 +49,9 @@ Pagination is for collections that grow. An endpoint may return a plain list —
 3. **The bound is stated in the contract.** The route's OpenAPI description names the
    maximum cardinality, so a reviewer can see why the endpoint is exempt.
 
-Batch lookups qualify through the request instead: an endpoint answering `?ids=a,b,c`
-returns at most as many rows as ids requested, provided validation caps the id count.
-Document that cap the same way.
+Batch lookups qualify through the request instead: a
+[batch lookup](./batch-lookups.md) answers at most as many IDs as the request names,
+and its schema and handler cap that number. It never takes `RelayPage`.
 
 Everything else — anything tenant-scoped, user-generated, or time-accumulating —
 paginates from its first release. **When in doubt, paginate**: retrofitting a
@@ -320,3 +320,4 @@ artifact generation, stable operation IDs, and document conformance tests.
 - [Servant API Design](./servant-routes.md)
 - [Generating the OpenAPI Document from Servant Types](./openapi-from-types.md)
 - [RFC 9457 Problem Details for Error Bodies](./rfc9457-problem-details.md)
+- [Batch Lookups Beside Every Lookup by ID](./batch-lookups.md)

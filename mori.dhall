@@ -50,7 +50,7 @@ in  Schema.Project::{ project =
         , kind = Schema.DocKind.Guide
         , audience = Schema.DocAudience.Module
         , description = Some
-            "Overview of the route, response, contract, integration-testing, observability, pagination, and health standards for Servant APIs"
+            "Overview of the route, response, contract, integration-testing, observability, pagination, batch-lookup, and health standards for Servant APIs"
         , location =
             Schema.DocLocation.LocalFile "patterns/api/overview.md"
         }
@@ -272,6 +272,15 @@ in  Schema.Project::{ project =
         , location =
             Schema.DocLocation.LocalFile
               "patterns/api/relay-pagination.md"
+        }
+      , Schema.DocRef::{ key = "api-batch-lookups"
+        , kind = Schema.DocKind.Cookbook
+        , audience = Schema.DocAudience.Module
+        , description = Some
+            "Batch lookups beside every lookup by ID: a capped POST /<collection>/batch route that returns found items keyed by ID plus a missing list through the single lookup's payload schema, one array-parameter query, a conformance test proving agreement with the single lookup, and a gateway DataLoader with maxBatchSize set to the cap"
+        , location =
+            Schema.DocLocation.LocalFile
+              "patterns/api/batch-lookups.md"
         }
       , Schema.DocRef::{ key = "api-health-endpoints"
         , kind = Schema.DocKind.Cookbook

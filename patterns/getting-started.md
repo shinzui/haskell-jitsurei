@@ -2,7 +2,7 @@
 type: Navigation
 title: "Find the right Haskell pattern"
 description: "Task-oriented routes into the Haskell standards, API conventions, CLI patterns, and agent guidance"
-timestamp: 2026-10-02T13:18:57Z
+timestamp: 2026-12-16T20:00:00Z
 generated:
   by: human:nadeem
   at: 2026-07-30T23:01:13Z
@@ -38,7 +38,8 @@ Read [Servant API patterns](api/overview.md). The usual order is:
    for the live HTTP contract.
 
 Use [Relay Pagination](api/relay-pagination.md) when an endpoint returns a
-collection.
+collection, and [Batch Lookups](api/batch-lookups.md) when it looks up an entity by
+ID.
 
 ## Building a Haskell CLI
 

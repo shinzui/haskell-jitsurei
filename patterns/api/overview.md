@@ -1,8 +1,8 @@
 ---
 type: Overview
 title: "Servant API patterns"
-description: "Prescriptive route, response, contract, integration testing, observability, pagination, and health conventions"
-timestamp: 2026-08-05T12:39:05Z
+description: "Prescriptive route, response, contract, integration testing, observability, pagination, batch lookup, and health conventions"
+timestamp: 2026-12-16T20:00:00Z
 generated:
   by: human:nadeem
   at: 2026-08-05T12:39:05Z
@@ -29,6 +29,7 @@ These are mutually reinforcing standards for production Servant services.
 - [Generating OpenAPI from Types](openapi-from-types.md) owns the published contract.
 - [Black-Box API Integration Testing with Hurl](hurl-integration-testing.md) owns live-wire acceptance tests.
 - [Relay Pagination](relay-pagination.md) owns list endpoints.
+- [Batch Lookups](batch-lookups.md) owns lookups by ID and their batch routes.
 - [OpenTelemetry Integration](opentelemetry-integration.md) owns trace and metric setup, including Servant route naming.
 - [Production Request Logging](request-logging.md) owns safe request records.
 - [Kubernetes Health Endpoints](health-endpoints.md) owns liveness and readiness.

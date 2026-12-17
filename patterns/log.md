@@ -1,5 +1,8 @@
 # Haskell Patterns Update Log
 
+## 2026-12-16
+* **Navigation**: getting-started sends lookups by ID to the new api/batch-lookups standard
+
 ## 2026-10-02
 * **Navigation**: getting-started routes new CLI configuration to `mori://shinzui/keiro-runtime-patterns/docs/config-settei-cli-standard` and kit distribution to the rewritten baikai-kit integration pattern; removed routes to obsolete Dhall and Claude subprocess documents
 

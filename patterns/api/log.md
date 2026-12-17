@@ -1,5 +1,9 @@
 # api Update Log
 
+## 2026-12-16
+* **Addition**: batch-lookups: every lookup by ID ships with a capped `POST /<collection>/batch` route that returns the found items, each carrying its ID, plus a `missing` list, through the single lookup's payload schema, with a conformance test proving the two agree. It came from a reflection on the TAN invitations gateway, where per-ID chapter and qualified-agent lookups forced DataLoaders to loop over the single lookup
+* **Consistency**: relay-pagination's capped batch-lookup exemption now points to batch-lookups and drops the `?ids=` example; the api overview lists the new standard
+
 ## 2026-10-22
 * **Correction**: servant-routes: the OverloadedRecordDot pitfall was wrong. HasField does see through (:-), and #label, selector application and dot syntax all typecheck on a generated client (GHC 9.12.4, servant 0.20.3.0, generic-lens 2.3.0.0). The section now keeps #label as the way to read route fields, and the Don't entry gives the real reason
 
