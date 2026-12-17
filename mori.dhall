@@ -4,6 +4,7 @@ let Schema =
 
 in  Schema.Project::{ project =
       Schema.ProjectIdentity::{ name = "haskell-jitsurei"
+        , stableId = Some "project_01ma12k2jxe0x85zt55ad4br4n"
       , namespace = "shinzui"
       , type = Schema.PackageType.Other "Documentation"
       , description = Some
